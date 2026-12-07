@@ -6,8 +6,8 @@
 </p>
 
 <h2><a href="https://brun0sant0s.github.io/myCV/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./docs/readme/headers/01-overview-dark.svg">
-  <img src="./docs/readme/headers/01-overview-light.svg" width="100%" alt="01 Overview">
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/readme/headers/overview-dark.svg">
+  <img src="./docs/readme/headers/overview-light.svg" width="100%" alt="01 Overview">
 </picture></a></h2>
 
 OurUber connects people who need a ride with drivers nearby. A client picks the pickup and destination on the map and sends a request; drivers see open requests in real time, answer with an estimated pickup time, and the client accepts or rejects the offer. From there both sides follow the ride on the same live status until it is completed and rated.
@@ -15,15 +15,15 @@ OurUber connects people who need a ride with drivers nearby. A client picks the 
 Each user has one account and switches between **client** and **driver** mode with a toggle in the header.
 
 <h2><a href="https://brun0sant0s.github.io/myCV/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./docs/readme/headers/02-screens-dark.svg">
-  <img src="./docs/readme/headers/02-screens-light.svg" width="100%" alt="02 Screens">
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/readme/headers/screens-dark.svg">
+  <img src="./docs/readme/headers/screens-light.svg" width="100%" alt="02 Screens">
 </picture></a></h2>
 
 <a href="https://brun0sant0s.github.io/myCV/"><img src="./docs/readme/screens.webp" width="100%" alt="Screens: launch, ride request on the map, open requests for drivers, driver offer, trips history and profile."></a>
 
 <h2><a href="https://brun0sant0s.github.io/myCV/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./docs/readme/headers/03-features-dark.svg">
-  <img src="./docs/readme/headers/03-features-light.svg" width="100%" alt="03 Features">
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/readme/headers/features-dark.svg">
+  <img src="./docs/readme/headers/features-light.svg" width="100%" alt="03 Features">
 </picture></a></h2>
 
 **Client**
@@ -44,8 +44,8 @@ Each user has one account and switches between **client** and **driver** mode wi
 - Email sign-up, sign-in and password reset, with the session kept between launches.
 
 <h2><a href="https://brun0sant0s.github.io/myCV/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./docs/readme/headers/04-tech-stack-dark.svg">
-  <img src="./docs/readme/headers/04-tech-stack-light.svg" width="100%" alt="04 Tech stack">
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/readme/headers/tech-stack-dark.svg">
+  <img src="./docs/readme/headers/tech-stack-light.svg" width="100%" alt="04 Tech stack">
 </picture></a></h2>
 
 | Area | Tools |
@@ -71,8 +71,8 @@ src/
 ```
 
 <h2><a href="https://brun0sant0s.github.io/myCV/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./docs/readme/headers/05-run-locally-dark.svg">
-  <img src="./docs/readme/headers/05-run-locally-light.svg" width="100%" alt="05 Run locally">
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/readme/headers/run-locally-dark.svg">
+  <img src="./docs/readme/headers/run-locally-light.svg" width="100%" alt="05 Run locally">
 </picture></a></h2>
 
 Requirements: a current Node.js LTS, and an Android or iOS device with Expo Go, or an emulator.
