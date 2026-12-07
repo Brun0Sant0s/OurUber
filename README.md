@@ -5,26 +5,26 @@
   Built with <b>React Native</b>, <b>Expo</b>, <b>TypeScript</b> and <b>Firebase</b>.
 </p>
 
-<h2><picture>
+<h2><a href="https://brun0sant0s.github.io/myCV/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./docs/readme/headers/01-overview-dark.svg">
-  <a href="https://brun0sant0s.github.io/myCV/"><img src="./docs/readme/headers/01-overview-light.svg" width="100%" alt="01 Overview"></a>
-</picture></h2>
+  <img src="./docs/readme/headers/01-overview-light.svg" width="100%" alt="01 Overview">
+</picture></a></h2>
 
 OurUber connects people who need a ride with drivers nearby. A client picks the pickup and destination on the map and sends a request; drivers see open requests in real time, answer with an estimated pickup time, and the client accepts or rejects the offer. From there both sides follow the ride on the same live status until it is completed and rated.
 
 Each user has one account and switches between **client** and **driver** mode with a toggle in the header.
 
-<h2><picture>
+<h2><a href="https://brun0sant0s.github.io/myCV/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./docs/readme/headers/02-screens-dark.svg">
-  <a href="https://brun0sant0s.github.io/myCV/"><img src="./docs/readme/headers/02-screens-light.svg" width="100%" alt="02 Screens"></a>
-</picture></h2>
+  <img src="./docs/readme/headers/02-screens-light.svg" width="100%" alt="02 Screens">
+</picture></a></h2>
 
 <a href="https://brun0sant0s.github.io/myCV/"><img src="./docs/readme/screens.webp" width="100%" alt="Screens: launch, ride request on the map, open requests for drivers, driver offer, trips history and profile."></a>
 
-<h2><picture>
+<h2><a href="https://brun0sant0s.github.io/myCV/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./docs/readme/headers/03-features-dark.svg">
-  <a href="https://brun0sant0s.github.io/myCV/"><img src="./docs/readme/headers/03-features-light.svg" width="100%" alt="03 Features"></a>
-</picture></h2>
+  <img src="./docs/readme/headers/03-features-light.svg" width="100%" alt="03 Features">
+</picture></a></h2>
 
 **Client**
 - Pick pickup and destination on a Google Map, with the address filled in from the location (reverse geocoding).
@@ -43,10 +43,10 @@ Each user has one account and switches between **client** and **driver** mode wi
 - Trips history grouped by state, and a profile with client and driver statistics.
 - Email sign-up, sign-in and password reset, with the session kept between launches.
 
-<h2><picture>
+<h2><a href="https://brun0sant0s.github.io/myCV/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./docs/readme/headers/04-tech-stack-dark.svg">
-  <a href="https://brun0sant0s.github.io/myCV/"><img src="./docs/readme/headers/04-tech-stack-light.svg" width="100%" alt="04 Tech stack"></a>
-</picture></h2>
+  <img src="./docs/readme/headers/04-tech-stack-light.svg" width="100%" alt="04 Tech stack">
+</picture></a></h2>
 
 | Area | Tools |
 | --- | --- |
@@ -70,10 +70,10 @@ src/
 └── utils/         distance between coordinates
 ```
 
-<h2><picture>
+<h2><a href="https://brun0sant0s.github.io/myCV/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./docs/readme/headers/05-run-locally-dark.svg">
-  <a href="https://brun0sant0s.github.io/myCV/"><img src="./docs/readme/headers/05-run-locally-light.svg" width="100%" alt="05 Run locally"></a>
-</picture></h2>
+  <img src="./docs/readme/headers/05-run-locally-light.svg" width="100%" alt="05 Run locally">
+</picture></a></h2>
 
 Requirements: a current Node.js LTS, and an Android or iOS device with Expo Go, or an emulator.
 
