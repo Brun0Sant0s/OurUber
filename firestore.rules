@@ -1,0 +1,74 @@
+rules_version = '2';
+
+// Access rules for the OurUber Firestore database.
+// Every request needs a signed-in user; each user only changes what the ride flow needs.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function changed() {
+      return request.resource.data.diff(resource.data).affectedKeys();
+    }
+
+    // users/{uid}: one profile per account
+    match /users/{uid} {
+      // Own profile, or a single profile by id (the other side of a ride). Listing every user is not allowed.
+      allow get: if signedIn();
+      allow list: if false;
+
+      // A new profile starts without ratings.
+      allow create: if signedIn() && request.auth.uid == uid
+        && request.resource.data.driverRating == null
+        && request.resource.data.driverRatingCount == 0;
+
+      // The owner edits their own profile, but cannot change their own rating.
+      allow update: if signedIn() && request.auth.uid == uid
+        && !changed().hasAny(['driverRating', 'driverRatingCount']);
+
+      // The other side of a ride only changes the ride state, or adds one rating.
+      allow update: if signedIn() && request.auth.uid != uid
+        && changed().hasOnly(['status', 'activeServiceId', 'updatedAt', 'driverRating', 'driverRatingCount'])
+        && (!changed().hasAny(['driverRatingCount'])
+            || request.resource.data.driverRatingCount == resource.data.get('driverRatingCount', 0) + 1);
+
+      allow delete: if false;
+    }
+
+    // services/{id}: ride requests
+    match /services/{id} {
+      function isClient() {
+        return resource.data.clientId == request.auth.uid;
+      }
+      function isDriver() {
+        return resource.data.driverId == request.auth.uid;
+      }
+
+      // Open requests are visible to drivers; any other ride only to its client and driver.
+      allow read: if signedIn()
+        && (resource.data.status in ['pending', 'negotiating'] || isClient() || isDriver());
+
+      // A client opens a request in their own name, with no driver yet.
+      allow create: if signedIn()
+        && request.resource.data.clientId == request.auth.uid
+        && request.resource.data.driverId == null
+        && request.resource.data.status == 'pending';
+
+      // The client and the driver update their ride; the client stays the same.
+      allow update: if signedIn() && (isClient() || isDriver())
+        && request.resource.data.clientId == resource.data.clientId;
+
+      // A driver sends an offer on an open request, in their own name.
+      allow update: if signedIn()
+        && resource.data.status == 'pending'
+        && request.resource.data.status == 'negotiating'
+        && request.resource.data.driverId == request.auth.uid
+        && request.resource.data.clientId == resource.data.clientId;
+
+      // An offer that expires is removed by the client or the driver.
+      allow delete: if signedIn() && (isClient() || isDriver());
+    }
+  }
+}
